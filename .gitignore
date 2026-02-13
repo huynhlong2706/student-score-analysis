@@ -2,6 +2,7 @@
 venv/
 env/
 ENV/
+streamlit_env/
 
 # Python
 __pycache__/
